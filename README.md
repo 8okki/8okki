@@ -1,16 +1,40 @@
-## Hi there 👋
 
-<!--
-**8okki/8okki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hello, I'm Thomas Lee 👋
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧑‍💻 About Me
+
+* **Software Engineer** with over 4 years of experience in Web Development and high-volume E-commerce Systems.
+* **Transitioning to Web3:** Currently dedicated to learning and building Full-stack dApps (Decentralized Applications) and exploring blockchain infrastructure.
+* **Core Interests:** Deeply fascinated by Decentralized Finance (DeFi) and the potential of cryptocurrency systems.
+* **Collaboration:** Always keen to collaborate on innovative projects with passionate builders.
+
+---
+
+### 🛠️ Tech Stack & Toolkit
+
+| Category | Technologies |
+| :--- | :--- |
+| **Backend & Core** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-000?style=for-the-badge&logo=MySQL&logoColor=4479A1) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) |
+| **Blockchain** | ![Solidity](https://img.shields.io/badge/Solidity-black?style=for-the-badge&logo=solidity) ![Hardhat](https://img.shields.io/badge/hardhat-yellow.svg?style=for-the-badge&logoColor=black) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white) |
+| **Dev Tools** |  ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+
+---
+
+### 🏅 Accomplishments & Certifications
+
+* **Hackathon Finalist:** Finalist of [**ETHOnline 2025 Hackathon**](https://ethglobal.com/showcase/siphon-protocol-i4zv6)
+* **Professional Certification:** Adobe Certified Professional - Adobe Commerce Developer
+
+---
+
+### 🌐 My Web3 Journey
+
+* **ETHOnline 2025 Hacker POAP:**
+    <br>
+    <a href="https://collectors.poap.xyz/token/7486356">
+      <img src="https://assets.poap.xyz/aff6ed56-55d1-405f-b31e-28a568a6ea3a.png" alt="ethonline-2025-hacker-poap" width="200"/>
+    </a>
+
+</div>
