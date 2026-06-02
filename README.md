@@ -6,8 +6,8 @@
 
 * **Software Engineer** with over 4 years of experience in Web Development and high-volume E-commerce Systems.
 * **Transitioning to Web3:** Currently dedicated to learning and building Full-stack dApps (Decentralized Applications) and exploring blockchain infrastructure.
-* **Core Interests:** Deeply fascinated by Decentralized Finance (DeFi) and the potential of cryptocurrency systems.
-* **Collaboration:** Always keen to collaborate on innovative projects with passionate builders.
+* **Core Interests:** Deeply fascinated by Decentralized Finance (DeFi), Agentic Economy, and underlying infrastructural technologies (Chain abstraction, gasless transactions, ZK, rollups, & etc.)
+* **Collaboration:** Always keen to collaborate on innovative projects with passionate builders, and contribute to the community.
 
 ---
 
