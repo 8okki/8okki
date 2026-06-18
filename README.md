@@ -31,10 +31,12 @@
 
 ### 🌐 My Web3 Journey
 
-* **ETHOnline 2025 Hacker POAP:**
+* **ETHGlobal Hackathons:**
     <br>
     <a href="https://collectors.poap.xyz/token/7486356">
       <img src="https://assets.poap.xyz/aff6ed56-55d1-405f-b31e-28a568a6ea3a.png" alt="ethonline-2025-hacker-poap" width="200"/>
     </a>
-
+    <a href="https://collectors.poap.xyz/token/7591681">
+      <img src="https://assets.poap.xyz/c1b281ad-0b0d-4ee0-b608-d85c2827dee7.png" alt="ethglobal-nyc-2026-hacker-poap" width="200"/>
+    </a>
 </div>
