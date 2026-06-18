@@ -39,4 +39,7 @@
     <a href="https://collectors.poap.xyz/token/7591681">
       <img src="https://assets.poap.xyz/c1b281ad-0b0d-4ee0-b608-d85c2827dee7.png" alt="ethglobal-nyc-2026-hacker-poap" width="200"/>
     </a>
+* **ETHConf 2026**
+    <br>
+    <img width="200" height="200" alt="Thomas-Lee-Meet-Me-At-ETHConf (1)" src="https://github.com/user-attachments/assets/79ca5f81-3ec9-4917-9a1c-e272e9f86c8e" />
 </div>
