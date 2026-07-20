@@ -5,8 +5,8 @@
 ### 🧑‍💻 About Me
 
 * **Software Engineer** with over 4 years of experience in Web Development and high-volume E-commerce Systems.
-* **Transitioning to Web3:** Currently dedicated to learning and building Full-stack dApps (Decentralized Applications) and exploring blockchain infrastructure.
-* **Core Interests:** Deeply fascinated by Decentralized Finance (DeFi), Agentic Economy, and underlying infrastructural technologies (Chain abstraction, gasless transactions, ZK, rollups, & etc.)
+* **Transitioning to Web3:** Currently dedicated with building Full-stack dApps (Decentralized Applications) and exploring blockchain ecosystem.
+* **Core Interests:** Deeply fascinated by Decentralized Finance (DeFi), Agentic Economy, and underlying infrastructural technologies (Chain abstraction, stablecoin nanopayments, ZK, rollups, & etc.)
 * **Collaboration:** Always keen to collaborate on innovative projects with passionate builders, and contribute to the community.
 
 ---
@@ -15,7 +15,7 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Backend & Core** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-000?style=for-the-badge&logo=MySQL&logoColor=4479A1) |
+| **Backend & Core** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=Go&logoColor=white&style=for-the-badge) ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-000?style=for-the-badge&logo=MySQL&logoColor=4479A1) |
 | **Frontend** | ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/-ReactJs-61DAFB?logo=react&logoColor=white&style=for-the-badge) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) |
 | **Blockchain** | ![Solidity](https://img.shields.io/badge/Solidity-black?style=for-the-badge&logo=solidity) ![Foundry](https://img.shields.io/badge/foundry-white?style=for-the-badge&logoColor=black) ![Hardhat](https://img.shields.io/badge/hardhat-yellow.svg?style=for-the-badge&logoColor=black) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white) |
 | **Dev Tools** |  ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
