@@ -24,8 +24,10 @@
 
 ### 🏅 Accomplishments & Certifications
 
-* **Hackathon Finalist:** Finalist of [**ETHOnline 2025 Hackathon**](https://ethglobal.com/showcase/siphon-protocol-i4zv6)
-* **Professional Certification:** Adobe Certified Professional - Adobe Commerce Developer
+* Finalist of [**ETHOnline 2025 Hackathon**](https://ethglobal.com/showcase/siphon-protocol-i4zv6)
+* Arc (Circle's stablecoin-native L1 blockchain) bootcamp <br>
+<img width="280" height="180" alt="arc-bootcamp-certification-of-participation" src="https://github.com/user-attachments/assets/70cb53f5-57bc-4cb3-9c4b-ba5935fa2fb5" /> <br>
+* Adobe Certified Professional - Adobe Commerce Developer
 
 ---
 
